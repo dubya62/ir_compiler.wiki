@@ -28,3 +28,26 @@
 * Convert breaks into jumps
 * Convert while loops to if statements and jumps
 * Convert for loops to if statements and jumps
+
+# Operator Converter
+* Combine multi-token operations
+* Break operations from returns and if statement headers
+* Convert assignment operators to assignment and the operator
+* Remove type casts using Type Checker
+* Convert unary operators to binary operators
+* Insert "call" and "access" tokens as operators
+* Infer remaining types using Type Checker
+* Break up lines so that no more than 1 operation happens per line (not including assignment)
+* Remove unary plus and minus
+* Convert arrow operator to deref and structure access
+* Remove or-equal operators
+* Normalize all if statements to require an else clause
+* Remove logical or
+* Remove logical and
+* Remove logical not
+* Remove parenthesis
+
+# Type Checker
+* Happens within the operator converter
+* Generates a system independent type table for each identifier
+* All types are now removed from the representation
